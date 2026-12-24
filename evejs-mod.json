@@ -1,0 +1,49 @@
+{
+  "author": {
+    "id": "au-mwxfmuhq1j5p",
+    "keyId": "8ffff1ca5559",
+    "name": "Mimataer"
+  },
+  "category": "玩法",
+  "changelog": "",
+  "conflicts": [
+    "better-loot",
+    "mission-content-repair",
+    "npc-loot-rules",
+    "npc-loot-rules-261028"
+  ],
+  "delisted": false,
+  "description": "简单还原普通NPC、指挥官与官员的掉落",
+  "displayName": "普通NPC掉落",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-npc-loot-core/releases/download/v1.0.5/evejs-npc-loot-core-1.0.5.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261130.x",
+    "261223.x"
+  ],
+  "featured": false,
+  "highlights": [
+    "本模组覆盖当前服务端所有使用本模组掉落表的普通/指挥官/官员 profile（4416 条绑定）；其他特殊/远征身份回退原生掉落",
+    "本模组掉落表 ID 统一加 `evejs_npc_loot_core__` 前缀，不再覆盖服务端原生的同名牌"
+  ],
+  "history": [],
+  "id": "evejs-npc-loot-core",
+  "publishedAt": "2026-12-24",
+  "readme": [
+    "简单还原普通NPC、指挥官与官员的掉落"
+  ],
+  "repo": "https://github.com/Mimataer/evejs-mod-evejs-npc-loot-core",
+  "requiresRestart": true,
+  "sha256": "a761867e2a5c514936c539dfa896d3631a28ef6057bded4a1bb0f13d3412cbf7",
+  "sizeBytes": 109580,
+  "tags": [
+    "掉落",
+    "NPC"
+  ],
+  "version": "1.0.5"
+}
